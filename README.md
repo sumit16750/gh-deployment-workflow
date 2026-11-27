@@ -4,7 +4,7 @@ This project demonstrates Continuous Integration and Continuous Deployment (CI/C
 
 ## Project URL
 
-https://sumit16750.github.io/gh-deployment-workflow/
+(https://roadmap.sh/projects/github-actions-deployment-workflow)
 
 ## Repository URL
 
